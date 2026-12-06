@@ -29,7 +29,7 @@ CREATE TABLE `expenses` (
   `category` varchar(30) DEFAULT NULL,
   `amount` int(11) DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -45,7 +45,8 @@ INSERT INTO `expenses` VALUES
 (3,'Notebook','Study',60),
 (4,'Pizza','Food',250),
 (5,'Bus','Travel',30),
-(6,'Pen','Study',10);
+(6,'Pen','Study',10),
+(7,'Tea','Food',15);
 /*!40000 ALTER TABLE `expenses` ENABLE KEYS */;
 UNLOCK TABLES;
 COMMIT;
@@ -60,4 +61,4 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*M!100616 SET NOTE_VERBOSITY=@OLD_NOTE_VERBOSITY */;
 
--- Dump completed on 2026-12-05 15:22:21
+-- Dump completed on 2026-12-06 14:12:34
