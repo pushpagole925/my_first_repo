@@ -11,14 +11,6 @@ def dekho():
         print(row[0], row[1])
     conn.close()
 
-while True:
-    print("1. Dekho")
-    print("2. Exit")
-    choice = input("Choice: ")
-    if choice == "1":
-        dekho()
-    elif choice == "2":
-        break
 def total():
     conn = connect()
     cur = conn.cursor()
@@ -26,17 +18,7 @@ def total():
     result = cur.fetchone()
     print("Total:", result[0])
     conn.close()
-while True:
-    print("1. Dekho")
-    print("2. Total")
-    print("3. Exit")
-    choice = input("Choice: ")
-    if choice == "1":
-        dekho()
-    elif choice == "2":
-        total()
-    elif choice == "3":
-        break
+
 def add():
     item = input("Item: ")
     category = input("Category: ")
@@ -47,6 +29,7 @@ def add():
     conn.commit()
     conn.close()
     print("Add ho gaya!")
+
 while True:
     print("1. Dekho")
     print("2. Total")
