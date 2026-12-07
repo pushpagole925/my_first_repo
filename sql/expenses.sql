@@ -58,6 +58,7 @@ CREATE TABLE `expenses` (
   `item` varchar(50) DEFAULT NULL,
   `category` varchar(30) DEFAULT NULL,
   `amount` int(11) DEFAULT NULL,
+  `spent_on` date DEFAULT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
@@ -70,13 +71,13 @@ SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `expenses` WRITE;
 /*!40000 ALTER TABLE `expenses` DISABLE KEYS */;
 INSERT INTO `expenses` VALUES
-(1,'Samosa','Food',20),
-(2,'Auto','Travel',50),
-(3,'Notebook','Study',60),
-(4,'Pizza','Food',250),
-(5,'Bus','Travel',30),
-(6,'Pen','Study',10),
-(7,'Tea','Food',15);
+(1,'Samosa','Food',20,'2026-12-07'),
+(2,'Auto','Travel',50,'2026-12-07'),
+(3,'Notebook','Study',60,'2026-12-07'),
+(4,'Pizza','Food',250,'2026-11-15'),
+(5,'Bus','Travel',30,'2026-12-07'),
+(6,'Pen','Study',10,'2026-12-07'),
+(7,'Tea','Food',15,'2026-12-07');
 /*!40000 ALTER TABLE `expenses` ENABLE KEYS */;
 UNLOCK TABLES;
 COMMIT;
@@ -91,4 +92,4 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*M!100616 SET NOTE_VERBOSITY=@OLD_NOTE_VERBOSITY */;
 
--- Dump completed on 2026-12-07 11:46:21
+-- Dump completed on 2026-12-07 11:55:41
