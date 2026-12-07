@@ -1,4 +1,4 @@
-# My First Repo
+- SQL practice with MariaDB (expenses table)# My First Repo
 
 Python aur SQL seekhne ka mera practice project.
 
